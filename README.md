@@ -159,6 +159,7 @@ A short on-ramp for someone coming from a pure IT/web/AD pentesting background:
 | [Alana Murray](https://www.linkedin.com/in/alana-murray-065a64297) | Works in OT/ICS security at Halifax Water, a Canadian utility. |
 | [Andrew Ginter](https://www.linkedin.com/in/andrewginter/) | VP of Industrial Security at Waterfall Security. Author of "Engineering-Grade OT Security." |
 | [Anna Ribeiro](https://www.linkedin.com/in/anna-ribeiro-59a82264/) | Journalist and editor at Industrial Cyber, covering OT/ICS security news. |
+| [Britley Hoff](https://www.linkedin.com/in/britley-h-2a429811/) | AI Infrastructure engineer with background in zLinux, Mainframes, and ICS/OT. Creator of "Crosscreak" water treatment plant ICS pentesting lab |
 | [Bryan Singer](https://www.linkedin.com/in/bryan-l-singer/) | OT security leader at Accenture. Co-author of "Hacking Exposed Industrial Control Systems." |
 | [Bryson Bort](https://www.linkedin.com/in/brysonbort/) | Founder of ICS Village and SCYTHE. Prominent OT security advocate and speaker. |
 | [Chris Sistrunk](https://www.linkedin.com/in/chrissistrunk/) | OT security expert at Mandiant. Well known ICS incident response voice. |
@@ -234,7 +235,9 @@ A short on-ramp for someone coming from a pure IT/web/AD pentesting background:
 
 
 ## Labs, Simulators & Virtual PLCs
-
+| Name | Description |
+|---|---|
+| [Crosscreak](https://github.com/wren-creator/crosscreek) | A mock municipal water treatment plant and power substation, with simulated PLCs, for authorised ICS and OT security training. |
 
 ## Hardware to Buy
 
